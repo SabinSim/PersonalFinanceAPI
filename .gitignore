@@ -1,5 +1,19 @@
-# SQLite DB 파일
+# Build results
+bin/
+obj/
+
+# SQLite DB
 *.db
 *.db-shm
 *.db-wal
 
+# Rider IDE
+.idea/
+
+# User-specific files
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
